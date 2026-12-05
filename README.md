@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there, I'm Stephen Muchemi 👋
 
-<!--
-**stephenmuchemi091-dot/stephenmuchemi091-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I'm a passionate developer currently building my skills in web development and software engineering.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🔭 I’m currently working on web development projects and weekly coding challenges.
+- 🌱 I’m currently learning **JavaScript**, **HTML**, and modern frontend practices.
+- 🤝 I’m looking to collaborate on beginner-friendly open-source projects and web apps.
+- ⚡ Fun fact: Every great developer started with `console.log("Hello, World!")`.
+
+---
+
+### 🛠️ Languages & Tools
+![JavaScript]
+![HTML5]
+![CSS3]
+![Git]
+![GitHub]
+
+---
+
+### 📊 My GitHub Stats
+![Stephen's GitHub stats](https://vercel.app)
+
+---
+
+### 📫 How to Reach Me
+- 💼 **LinkedIn:** [Add your LinkedIn link here]
+- 📧 **Email:** [Add your email address here]
+- 🌐 **Portfolio:** [Add your website link here]
