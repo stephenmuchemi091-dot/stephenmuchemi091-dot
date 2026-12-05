@@ -13,11 +13,11 @@ Welcome to my GitHub profile! I'm a passionate developer currently building my s
 ---
 
 ### 🛠️ Languages & Tools
-#JavaScript
-#HTML5
-#CSS3
-#Git
-#GitHub
+JavaScript
+HTML5
+CSS3
+Git
+GitHub
 
 ---
 
