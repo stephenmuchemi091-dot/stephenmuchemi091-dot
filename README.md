@@ -21,8 +21,6 @@ Welcome to my GitHub profile! I'm a passionate developer currently building my s
 
 ---
 
-### 📊 My GitHub Stats
-![Stephen's GitHub stats](https://vercel.app)
 
 ---
 
