@@ -30,3 +30,5 @@ Welcome to my GitHub profile! I'm a passionate developer currently building my s
 - 💼 **LinkedIn:** [Add your LinkedIn link here]
 - 📧 **Email:** [Add your email address here]
 - 🌐 **Portfolio:** [Add your website link here]
+- [Nyumba-link live site](https://nyumba-link-eta.vercel.app/index.html)
+- [iyf-s12-communityhub-team-Stacy-JOtieno](https://github.com/Stacy-JOtieno/iyf-s12-communityhub-team-Stacy-JOtieno)
