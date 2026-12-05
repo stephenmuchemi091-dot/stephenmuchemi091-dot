@@ -32,3 +32,4 @@ Welcome to my GitHub profile! I'm a passionate developer currently building my s
 - 🌐 **Portfolio:** [Add your website link here]
 - [Nyumba-link live site](https://nyumba-link-eta.vercel.app/index.html)
 - [iyf-s12-communityhub-team-Stacy-JOtieno](https://github.com/Stacy-JOtieno/iyf-s12-communityhub-team-Stacy-JOtieno)
+- [live site](https://stephenmuchemi091-dot.github.io/stephenmuchemi091-dot/)
